@@ -1,0 +1,18 @@
+[package]
+name = "txen"
+version = "0.1.0"
+edition = "2024"
+description = "Keyboard-driven image editor for mixing: layers, blends, ASCII art and blocks, AI subject selection, animated wallpapers"
+license = "MIT"
+repository = "https://github.com/Vitruvi0/txen"
+
+[dependencies]
+eframe = "0.38"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "bmp", "gif", "tiff"] }
+ab_glyph = "0.2"
+ort = "2.0.0-rc.15"
+rfd = "0.18"
+ureq = "3"
+
+[profile.dev]
+opt-level = 2 # image processing without optimizations is unusable

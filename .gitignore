@@ -1,0 +1,66 @@
+# Build output
+/target
+**/*.rs.bk
+*.pdb
+perf.data*
+flamegraph.svg
+
+# txen: projects, temporary saves, downloaded models
+*.txen
+*.txen.tmp
+*.onnx
+*.part
+
+# Personal images and exports dropped in the repository root
+# (images for the repo belong in assets/ or docs/)
+/*.png
+/*.jpg
+/*.jpeg
+/*.webp
+/*.gif
+/*.bmp
+/*.tif
+/*.tiff
+/*.heic
+/*.avif
+/*.jxl
+/*.psd
+/*.mp4
+/*.webm
+/*.ans
+/*.txt
+/samples/
+/out/
+
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets/
+
+# Editors and IDEs
+.vscode/
+.idea/
+.zed/
+*.swp
+*.swo
+*~
+\#*\#
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# AI assistants: local notes, never published
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+.mcp.json
+AGENTS.md
+.cursor/
+.aider*

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>txen</title>
+  <!-- two layers mixed in difference mode: a solid image and a grid of ASCII dots, inverted where they overlap -->
+  <rect width="256" height="256" fill="#0f0f0f"/>
+  <path fill="#3d3d3d" fill-rule="evenodd" d="M12 12h232v232h-232zM16 16v224h224v-224z"/>
+  <path fill="#f5f5f5" fill-rule="evenodd" d="M48 48h112v112h-112zM104 104h16v16h-16zM104 136h16v16h-16zM104 168h16v16h-16zM104 200h16v16h-16zM136 104h16v16h-16zM136 136h16v16h-16zM136 168h16v16h-16zM136 200h16v16h-16zM168 104h16v16h-16zM168 136h16v16h-16zM168 168h16v16h-16zM168 200h16v16h-16zM200 104h16v16h-16zM200 136h16v16h-16zM200 168h16v16h-16zM200 200h16v16h-16z"/>
+</svg>
